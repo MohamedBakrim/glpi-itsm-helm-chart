@@ -35,7 +35,7 @@ replicaCount: 1
 # the exact same image bits on every node/registry pull.
 image:
   repository: odaafane/glpi-php-fpm
-  tag: "12.0.2-EOLS@sha256:5002b889b19dfba0b0be7b4efff30bc327fbf5b5c4142b6782f1a58b401504a8"
+  tag: "12.0.3-EOLS@sha256:acfa8d574ecce438445dd7e2aac34c201ab18ce4b893c25daa196ebcd14b39c9"
 
   # IfNotPresent = reuse the node's cached image (it's digest-pinned, so cache
   # is safe). Use "Always" only if you re-tag the same version with new content.
@@ -55,7 +55,7 @@ nginx:
     # Aligned with the app image / Chart.yaml appVersion (12.0.8) so nginx
     # serves the matching GLPI static assets (css/js). Verified to exist on
     # Docker Hub (digest = manifest-list digest of tag 12.0.8; PHP 8.4.27).
-    tag: "12.0.2-EOLS@sha256:22aef4abe0dc17b853a9cff46478668e5cd5075088c780aa6135bc07b83f064e"
+    tag: "12.0.3-EOLS@sha256:c621692d41c10419c46e84ea007ba4a821b9afa9e539f7784233ebf9ce0c1e2e"
 
     pullPolicy: IfNotPresent
 

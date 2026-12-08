@@ -1,5 +1,5 @@
 apiVersion: v2
-appVersion: 12.0.2-EOLS
+appVersion: 12.0.3-EOLS
 dependencies:
 - condition: mariadb.enabled
   name: mariadb
@@ -12,4 +12,4 @@ dependencies:
 description: GLPI 12 (PHP-FPM + nginx + MariaDB + Valkey) on Kubernetes
 name: myhelm
 type: application
-version: 0.4.3
+version: 0.4.4
