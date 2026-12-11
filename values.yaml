@@ -55,7 +55,7 @@ nginx:
     # Aligned with the app image / Chart.yaml appVersion (12.0.8) so nginx
     # serves the matching GLPI static assets (css/js). Verified to exist on
     # Docker Hub (digest = manifest-list digest of tag 12.0.8; PHP 8.4.27).
-    tag: "12.0.3-EOLS@sha256:c621692d41c10419c46e84ea007ba4a821b9afa9e539f7784233ebf9ce0c1e2e"
+    tag: "12.0.3-EOLS@sha256:a6c57dbc29314abefa4676b9fb792bf4049d33f4bf3b59e67fffed61780a9760"
 
     pullPolicy: IfNotPresent
 
